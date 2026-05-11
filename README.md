@@ -21,12 +21,16 @@ A full-stack MERN application where users can view expert listings, check availa
 * Prevent double booking
 
 🚀 Run the Project
-#Frontend
+## Frontend
 
 Navigate to the client folder and start the React application:
-cd client
-npm start
 
-#Backend
-cd server
-node server.js
+  cd client
+  
+  npm start
+
+## Backend
+ 
+ cd server
+ 
+ node server.js
