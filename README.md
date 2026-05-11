@@ -19,3 +19,14 @@ A full-stack MERN application where users can view expert listings, check availa
 * Real-time slot updates
 * Session booking system
 * Prevent double booking
+
+🚀 Run the Project
+#Frontend
+
+Navigate to the client folder and start the React application:
+cd client
+npm start
+
+#Backend
+cd server
+node server.js
